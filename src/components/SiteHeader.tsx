@@ -89,7 +89,7 @@ export function SiteHeader() {
       </div>
 
       {open && (
-        <nav className="grid grid-cols-2 gap-x-6 gap-y-4 border-t border-border bg-background px-6 py-6 lg:hidden">
+        <nav className="grid max-h-[calc(100vh-6rem)] grid-cols-2 gap-x-6 gap-y-4 overflow-y-auto border-t border-border bg-background px-5 py-6 lg:hidden">
           {links.map((l) => (
             <Link
               key={l.to}

@@ -88,7 +88,16 @@
     color: var(--color-foreground);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
   }
+
+  /* Leave room for the sticky mobile action bar */
+  @media (max-width: 767px) {
+    body {
+      padding-bottom: 3.25rem;
+    }
+  }
+
 
   h1,
   h2,
@@ -106,10 +115,15 @@
 
 @utility eyebrow {
   font-family: var(--font-sans);
-  font-size: 0.6875rem;
-  letter-spacing: 0.34em;
+  font-size: 0.625rem;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--primary);
+
+  @media (min-width: 768px) {
+    font-size: 0.6875rem;
+    letter-spacing: 0.34em;
+  }
 }
 
 @utility gold-text {
@@ -134,13 +148,20 @@
   align-items: center;
   justify-content: center;
   gap: 0.65rem;
-  padding: 1rem 2.25rem;
-  font-size: 0.6875rem;
-  letter-spacing: 0.28em;
+  padding: 0.85rem 1.5rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
+  text-align: center;
   background: var(--primary);
   color: var(--primary-foreground);
   transition: all 0.5s var(--ease-silk);
+
+  @media (min-width: 768px) {
+    padding: 1rem 2.25rem;
+    font-size: 0.6875rem;
+    letter-spacing: 0.28em;
+  }
 
   &:hover {
     background: var(--champagne);
@@ -152,19 +173,27 @@
   align-items: center;
   justify-content: center;
   gap: 0.65rem;
-  padding: 1rem 2.25rem;
-  font-size: 0.6875rem;
-  letter-spacing: 0.28em;
+  padding: 0.85rem 1.5rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
+  text-align: center;
   border: 1px solid var(--border);
   color: var(--foreground);
   transition: all 0.5s var(--ease-silk);
+
+  @media (min-width: 768px) {
+    padding: 1rem 2.25rem;
+    font-size: 0.6875rem;
+    letter-spacing: 0.28em;
+  }
 
   &:hover {
     border-color: var(--primary);
     color: var(--primary);
   }
 }
+
 
 @utility frame {
   border: 1px solid var(--border);

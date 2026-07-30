@@ -50,15 +50,16 @@ export function SiteHeader() {
         </div>
       </div>
 
-      <div className="mx-auto grid max-w-[1600px] grid-cols-[minmax(0,1fr)_auto] items-center gap-6 px-6 py-3.5 md:px-12">
+      <div className="mx-auto grid max-w-[1600px] grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-3 md:gap-6 md:px-12 md:py-3.5">
         <Link to="/" className="min-w-0">
-          <span className="block font-display text-lg tracking-[0.3em] uppercase">
+          <span className="block truncate font-display text-base tracking-[0.24em] uppercase md:text-lg md:tracking-[0.3em]">
             Atelier<span className="text-primary"> Noir</span>
           </span>
-          <span className="mt-0.5 block text-[0.5rem] tracking-[0.32em] uppercase text-muted-foreground">
+          <span className="mt-0.5 hidden truncate text-[0.5rem] tracking-[0.32em] uppercase text-muted-foreground sm:block">
             {STUDIO.tagline}
           </span>
         </Link>
+
 
         <nav className="hidden items-center gap-5 lg:flex">
           {links.map((l) => (
@@ -88,7 +89,7 @@ export function SiteHeader() {
       </div>
 
       {open && (
-        <nav className="grid grid-cols-2 gap-x-6 gap-y-4 border-t border-border bg-background px-6 py-6 lg:hidden">
+        <nav className="grid max-h-[calc(100vh-6rem)] grid-cols-2 gap-x-6 gap-y-4 overflow-y-auto border-t border-border bg-background px-5 py-6 lg:hidden">
           {links.map((l) => (
             <Link
               key={l.to}

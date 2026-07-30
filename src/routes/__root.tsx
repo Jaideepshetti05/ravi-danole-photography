@@ -13,6 +13,8 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "../components/SiteHeader";
 import { SiteFooter } from "../components/SiteFooter";
+import { FloatingActions } from "../components/FloatingActions";
+
 
 
 function NotFoundComponent() {
@@ -80,19 +82,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Atelier Noir — Luxury Photography Studio" },
+      { title: "Atelier Noir Studios — Wedding Photographer in Bangalore" },
       {
         name: "description",
         content:
-          "Cinematic wedding, portrait and commercial photography. A luxury studio crafting timeless images in light and shadow.",
+          "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. 4.9★ Google rating, packages from ₹25,000.",
       },
-      { property: "og:site_name", content: "Atelier Noir" },
+      { property: "og:site_name", content: "Atelier Noir Studios" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:title", content: "Atelier Noir — Luxury Photography Studio" },
-      { name: "twitter:title", content: "Atelier Noir — Luxury Photography Studio" },
-      { property: "og:description", content: "Cinematic wedding, portrait and commercial photography. A luxury studio crafting timeless images in light and shadow." },
-      { name: "twitter:description", content: "Cinematic wedding, portrait and commercial photography. A luxury studio crafting timeless images in light and shadow." },
+      { property: "og:title", content: "Atelier Noir Studios — Wedding Photographer in Bangalore" },
+      { name: "twitter:title", content: "Atelier Noir Studios — Wedding Photographer in Bangalore" },
+      { property: "og:description", content: "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. Packages from ₹25,000." },
+      { name: "twitter:description", content: "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. Packages from ₹25,000." },
+
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f1f2e781-bcd7-4c93-a7ab-6b666b78e3fe/id-preview-59069c68--c05b4c57-fe46-4a52-b542-bd72b37cd065.lovable.app-1785416104113.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f1f2e781-bcd7-4c93-a7ab-6b666b78e3fe/id-preview-59069c68--c05b4c57-fe46-4a52-b542-bd72b37cd065.lovable.app-1785416104113.png" },
     ],
@@ -142,6 +145,8 @@ function RootComponent() {
         <Outlet />
       </main>
       <SiteFooter />
+      <FloatingActions />
+
     </QueryClientProvider>
   );
 }

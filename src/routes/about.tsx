@@ -1,21 +1,23 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import studio from "@/assets/studio.jpg";
-import workPortrait from "@/assets/work-portrait.jpg";
+import inHaldi from "@/assets/in-haldi.jpg";
+import { STUDIO, WHY_US, CITIES } from "@/lib/studio";
+import { TrustBar } from "@/components/TrustBar";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "The Studio — Atelier Noir Photography" },
+      { title: "About Atelier Noir — Photography Studio in Indiranagar, Bangalore" },
       {
         name: "description",
         content:
-          "Inside Atelier Noir: a small photography studio working in cinematic light, archival printing and unhurried craft.",
+          "Atelier Noir Studios is a Bangalore-based photography team with 10+ years and 1000+ Indian weddings and events covered across Karnataka and India.",
       },
-      { property: "og:title", content: "The Studio — Atelier Noir Photography" },
+      { property: "og:title", content: "About Atelier Noir Studios, Bangalore" },
       {
         property: "og:description",
         content:
-          "A small photography studio working in cinematic light, archival printing and unhurried craft.",
+          "A Bengaluru photography studio documenting Indian weddings, families and brands since 2014.",
       },
       { property: "og:url", content: "/about" },
     ],
@@ -24,71 +26,103 @@ export const Route = createFileRoute("/about")({
   component: About,
 });
 
+const team = [
+  { n: "Aravind Rao", r: "Founder & Lead Photographer", d: "Shoots candid; 600+ weddings across South India." },
+  { n: "Nisha Menon", r: "Creative Director", d: "Plans every ritual, styling and album layout." },
+  { n: "Vikram Shetty", r: "Cinematographer", d: "4K films, sync sound and story-led edits." },
+  { n: "Tejas Kumar", r: "Drone Pilot & Editor", d: "DGCA-licensed pilot and colour grading lead." },
+];
+
 function About() {
   return (
     <>
-      <section className="px-6 pt-40 pb-20 md:px-12 md:pt-56">
-        <div className="mx-auto grid max-w-[1600px] gap-16 md:grid-cols-[1.1fr_0.9fr]">
+      <section className="px-6 pt-32 pb-10 md:px-12 md:pt-40">
+        <div className="mx-auto grid max-w-[1600px] gap-12 md:grid-cols-[1fr_1fr]">
           <div>
-            <p className="eyebrow">The studio</p>
-            <h1 className="mt-8 font-display text-5xl leading-[0.95] md:text-7xl">
-              Fewer frames,
-              <span className="block italic gold-text">made properly.</span>
+            <p className="eyebrow">About the studio</p>
+            <h1 className="mt-3 font-display text-4xl leading-[1.02] md:text-6xl">
+              A Bengaluru studio built on{" "}
+              <span className="italic gold-text">family stories</span>
             </h1>
-            <p className="mt-10 max-w-lg text-sm leading-relaxed text-muted-foreground">
-              Atelier Noir began in a single rented darkroom in 2009. Today the
-              studio occupies two floors on Rue Volney, but the method has not
-              changed: available light where it flatters, shaped light where it
-              doesn't, and never more direction than a moment can carry.
+            <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
+              We started in 2014 with one camera and a Kannadiga wedding in Malleshwaram.
+              Ten years later, our team of photographers, cinematographers and editors has
+              covered more than a thousand events — from intimate namakarana ceremonies to
+              three-day destination weddings in Goa and Udaipur.
             </p>
-            <p className="mt-6 max-w-lg text-sm leading-relaxed text-muted-foreground">
-              Every commission is photographed by the studio director and finished
-              by hand. Files are colour-managed, backed to three archives, and
-              printed on cotton rag rated beyond a century.
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+              We know how Indian functions run: the muhurtham that shifts by an hour, the
+              aunties who must be in the frame, the vidaai that needs distance and respect.
+              That knowledge is why families trust us with the only version of the day they
+              will ever have.
             </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link to="/portfolio" className="btn-gold">
+                See our work
+              </Link>
+              <Link to="/contact" className="btn-outline-gold">
+                Visit the studio
+              </Link>
+            </div>
           </div>
           <img
-            src={workPortrait}
-            alt="Fine art black and white portrait made in the studio"
-            width={1200}
-            height={1500}
+            src={studio}
+            alt="Atelier Noir photography studio interior in Indiranagar, Bangalore"
+            width={1600}
+            height={1000}
             loading="lazy"
-            className="frame w-full object-cover"
+            className="frame h-full w-full object-cover"
           />
         </div>
       </section>
 
-      <section className="px-6 pb-28 md:px-12">
-        <div className="mx-auto grid max-w-[1600px] gap-10 border-y border-border py-16 sm:grid-cols-3">
-          {[
-            { k: "16", v: "Years photographing" },
-            { k: "24", v: "Commissions a year, by choice" },
-            { k: "11", v: "Countries worked in" },
-          ].map((s) => (
-            <div key={s.v}>
-              <p className="font-display text-6xl text-primary">{s.k}</p>
-              <p className="mt-3 text-[0.7rem] uppercase tracking-[0.24em] text-muted-foreground">
-                {s.v}
-              </p>
-            </div>
-          ))}
+      <TrustBar />
+
+      <section className="px-6 py-14 md:px-12">
+        <div className="mx-auto max-w-[1600px]">
+          <p className="eyebrow">The team</p>
+          <div className="mt-8 grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
+            {team.map((t) => (
+              <div key={t.n} className="border-t border-border pt-4">
+                <h2 className="font-display text-2xl">{t.n}</h2>
+                <p className="mt-1 text-[0.62rem] uppercase tracking-[0.2em] text-primary">
+                  {t.r}
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t.d}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
-      <section className="relative overflow-hidden">
-        <img
-          src={studio}
-          alt="Dark minimalist photography studio interior"
-          width={1600}
-          height={1000}
-          loading="lazy"
-          className="h-[55vh] w-full object-cover md:h-[75vh]"
-        />
-        <div className="veil absolute inset-0" />
-        <p className="absolute bottom-10 left-6 max-w-md font-display text-2xl italic md:bottom-16 md:left-12 md:text-4xl">
-          "A photograph should still be worth looking at when everyone in it has
-          changed."
-        </p>
+      <section className="border-y border-border bg-ink/60 px-6 py-14 md:px-12">
+        <div className="mx-auto grid max-w-[1600px] gap-10 md:grid-cols-[1fr_1fr]">
+          <img
+            src={inHaldi}
+            alt="Haldi ceremony candid photograph"
+            width={1200}
+            height={1500}
+            loading="lazy"
+            className="frame h-full w-full object-cover"
+          />
+          <div>
+            <p className="eyebrow">Why families choose us</p>
+            <div className="mt-6 grid gap-5 sm:grid-cols-2">
+              {WHY_US.map((w) => (
+                <div key={w.t}>
+                  <h3 className="font-display text-xl text-primary">{w.t}</h3>
+                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{w.d}</p>
+                </div>
+              ))}
+            </div>
+            <p className="mt-8 text-xs uppercase tracking-[0.2em] text-muted-foreground">
+              Studio: <span className="text-foreground">{STUDIO.address}</span>
+            </p>
+            <p className="mt-2 text-xs uppercase tracking-[0.2em] text-muted-foreground">
+              We travel to: <span className="text-primary">{CITIES.join(" · ")}</span>
+            </p>
+          </div>
+        </div>
       </section>
     </>
   );

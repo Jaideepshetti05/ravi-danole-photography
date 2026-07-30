@@ -1,10 +1,16 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
+import { STUDIO, waLink } from "@/lib/studio";
 
 const links = [
+  { to: "/", label: "Home" },
+  { to: "/weddings", label: "Weddings" },
+  { to: "/pre-wedding", label: "Pre Wedding" },
   { to: "/portfolio", label: "Portfolio" },
   { to: "/services", label: "Services" },
-  { to: "/about", label: "Studio" },
+  { to: "/packages", label: "Packages" },
+  { to: "/reviews", label: "Reviews" },
+  { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
 ] as const;
 
@@ -21,33 +27,53 @@ export function SiteHeader() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-700 ${
-        scrolled ? "bg-background/85 backdrop-blur-md border-b border-border" : ""
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
+        scrolled ? "bg-background/92 backdrop-blur-md border-b border-border" : ""
       }`}
     >
-      <div className="mx-auto grid max-w-[1600px] grid-cols-[minmax(0,1fr)_auto] items-center gap-6 px-6 py-5 md:px-12">
+      <div className="hidden border-b border-border/60 bg-ink/80 px-6 py-1.5 text-[0.6rem] uppercase tracking-[0.24em] text-muted-foreground md:block md:px-12">
+        <div className="mx-auto flex max-w-[1600px] items-center justify-between">
+          <span className="text-primary">★ 4.9 Google Rating · 500+ Happy Couples</span>
+          <span className="flex items-center gap-6">
+            <a href={STUDIO.phoneHref} className="hover:text-primary">
+              {STUDIO.phone}
+            </a>
+            <a
+              href={waLink("Hi Atelier Noir, I want to enquire about photography.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-primary"
+            >
+              WhatsApp Us
+            </a>
+          </span>
+        </div>
+      </div>
+
+      <div className="mx-auto grid max-w-[1600px] grid-cols-[minmax(0,1fr)_auto] items-center gap-6 px-6 py-3.5 md:px-12">
         <Link to="/" className="min-w-0">
-          <span className="block font-display text-xl tracking-[0.3em] uppercase">
+          <span className="block font-display text-lg tracking-[0.3em] uppercase">
             Atelier<span className="text-primary"> Noir</span>
           </span>
-          <span className="mt-1 block text-[0.55rem] tracking-[0.4em] uppercase text-muted-foreground">
-            Photography Studio
+          <span className="mt-0.5 block text-[0.5rem] tracking-[0.32em] uppercase text-muted-foreground">
+            {STUDIO.tagline}
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-10 md:flex">
+        <nav className="hidden items-center gap-5 lg:flex">
           {links.map((l) => (
             <Link
               key={l.to}
               to={l.to}
-              className="text-[0.7rem] uppercase tracking-[0.24em] text-muted-foreground transition-colors duration-500 hover:text-primary"
+              className="text-[0.65rem] uppercase tracking-[0.18em] text-muted-foreground transition-colors duration-300 hover:text-primary"
               activeProps={{ className: "text-primary" }}
+              activeOptions={{ exact: l.to === "/" }}
             >
               {l.label}
             </Link>
           ))}
-          <Link to="/contact" className="btn-outline-gold">
-            Book a session
+          <Link to="/contact" className="btn-gold !px-6 !py-2.5">
+            Book Now
           </Link>
         </nav>
 
@@ -55,24 +81,31 @@ export function SiteHeader() {
           type="button"
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle menu"
-          className="shrink-0 text-[0.7rem] uppercase tracking-[0.24em] text-primary md:hidden"
+          className="shrink-0 text-[0.7rem] uppercase tracking-[0.24em] text-primary lg:hidden"
         >
           {open ? "Close" : "Menu"}
         </button>
       </div>
 
       {open && (
-        <nav className="flex flex-col gap-6 border-t border-border bg-background px-6 py-8 md:hidden">
+        <nav className="grid grid-cols-2 gap-x-6 gap-y-4 border-t border-border bg-background px-6 py-6 lg:hidden">
           {links.map((l) => (
             <Link
               key={l.to}
               to={l.to}
               onClick={() => setOpen(false)}
-              className="font-display text-3xl text-foreground"
+              className="font-display text-2xl text-foreground"
             >
               {l.label}
             </Link>
           ))}
+          <Link
+            to="/contact"
+            onClick={() => setOpen(false)}
+            className="btn-gold col-span-2 mt-2"
+          >
+            Book Now
+          </Link>
         </nav>
       )}
     </header>

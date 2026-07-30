@@ -1,20 +1,21 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import workWedding from "@/assets/work-wedding.jpg";
+import { SERVICES, waLink, CITIES } from "@/lib/studio";
+import inDrone from "@/assets/in-drone.jpg";
 
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services & Investment — Atelier Noir" },
+      { title: "Photography Services in Bangalore — Wedding, Baby, Corporate | Atelier Noir" },
       {
         name: "description",
         content:
-          "Wedding, portrait and commercial photography collections, what each includes, and studio investment levels.",
+          "Wedding, pre-wedding, engagement, haldi, mehendi, maternity, baby, birthday, corporate, product and drone photography in Bangalore with clear INR pricing.",
       },
-      { property: "og:title", content: "Services & Investment — Atelier Noir" },
+      { property: "og:title", content: "Photography Services in Bangalore — Atelier Noir" },
       {
         property: "og:description",
         content:
-          "Photography collections for weddings, portraits and brands, with clear investment levels.",
+          "13 photography and cinematography services with prices, duration and deliverables.",
       },
       { property: "og:url", content: "/services" },
     ],
@@ -23,93 +24,50 @@ export const Route = createFileRoute("/services")({
   component: Services,
 });
 
-const collections = [
-  {
-    name: "Portrait Sitting",
-    from: "from $1,800",
-    summary:
-      "A two-hour studio or location sitting for individuals, families and founders.",
-    includes: [
-      "Pre-session direction & wardrobe notes",
-      "2 hours, one location",
-      "40 retouched archival files",
-      "One 11×14 fine art print",
-    ],
-  },
-  {
-    name: "Wedding Commission",
-    from: "from $9,500",
-    summary:
-      "Full-day documentary and editorial coverage, led personally by the studio director.",
-    includes: [
-      "Ten hours, two photographers",
-      "Engagement sitting included",
-      "600+ retouched archival files",
-      "Hand-bound linen album, 40 spreads",
-    ],
-    featured: true,
-  },
-  {
-    name: "Commercial & Brand",
-    from: "from $4,200 / day",
-    summary:
-      "Product, campaign and interior photography with tethered capture and colour management.",
-    includes: [
-      "Art direction & shot list",
-      "Studio, crew and lighting",
-      "Licensed usage, negotiable term",
-      "Delivery in 7 working days",
-    ],
-  },
-];
-
-const process = [
-  { n: "01", t: "Enquiry", d: "You share the date, the place and the feeling you're after." },
-  { n: "02", t: "Consultation", d: "We meet in studio or by video to shape the commission." },
-  { n: "03", t: "The day", d: "We work quietly, directing only where it serves the frame." },
-  { n: "04", t: "The archive", d: "Edited galleries, then prints and albums made to last." },
-];
-
 function Services() {
   return (
     <>
-      <section className="px-6 pt-40 pb-20 md:px-12 md:pt-56">
+      <section className="px-6 pt-32 pb-10 md:px-12 md:pt-40">
         <div className="mx-auto max-w-[1600px]">
-          <p className="eyebrow">Collections</p>
-          <h1 className="mt-8 max-w-3xl font-display text-5xl leading-[0.95] md:text-8xl">
-            Services &amp; <span className="italic gold-text">investment</span>
+          <p className="eyebrow">Services</p>
+          <h1 className="mt-3 max-w-3xl font-display text-4xl leading-[1.02] md:text-6xl">
+            Every celebration, <span className="italic gold-text">professionally covered</span>
           </h1>
+          <p className="mt-3 max-w-xl text-sm text-muted-foreground">
+            Starting prices shown. Combine services for a package discount — we shoot across{" "}
+            <span className="text-primary">{CITIES.join(", ")}</span>.
+          </p>
         </div>
       </section>
 
-      <section className="px-6 pb-28 md:px-12">
-        <div className="mx-auto grid max-w-[1600px] gap-6 md:grid-cols-3">
-          {collections.map((c) => (
-            <article
-              key={c.name}
-              className={`flex flex-col p-10 ${
-                c.featured ? "frame border-primary/60" : "frame"
-              }`}
-            >
-              <h2 className="font-display text-3xl">{c.name}</h2>
-              <p className="mt-3 text-[0.7rem] uppercase tracking-[0.24em] text-primary">
-                {c.from}
+      <section className="px-6 pb-14 md:px-12">
+        <div className="mx-auto grid max-w-[1600px] gap-3 md:grid-cols-2 lg:grid-cols-3">
+          {SERVICES.map((s) => (
+            <article key={s.name} className="frame flex flex-col p-6">
+              <h2 className="font-display text-2xl">{s.name}</h2>
+              <p className="mt-1 font-display text-2xl text-primary">{s.price}</p>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
+                {s.desc}
               </p>
-              <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-                {c.summary}
-              </p>
-              <ul className="mt-8 space-y-3 border-t border-border pt-8 text-sm text-muted-foreground">
-                {c.includes.map((i) => (
-                  <li key={i} className="flex gap-3">
-                    <span className="text-primary">—</span>
-                    <span>{i}</span>
-                  </li>
-                ))}
-              </ul>
-              <div className="mt-10 pt-2">
-                <Link to="/contact" className={c.featured ? "btn-gold" : "btn-outline-gold"}>
-                  Enquire
-                </Link>
+              <dl className="mt-5 space-y-1.5 border-t border-border pt-4 text-[0.68rem] uppercase tracking-[0.14em] text-muted-foreground">
+                <div className="flex justify-between gap-3">
+                  <dt>Duration</dt>
+                  <dd className="text-foreground">{s.duration}</dd>
+                </div>
+                <div className="flex justify-between gap-3">
+                  <dt>You get</dt>
+                  <dd className="text-right text-foreground">{s.deliverables}</dd>
+                </div>
+              </dl>
+              <div className="mt-5">
+                <a
+                  href={waLink(`Hi Atelier Noir, I'd like a quote for ${s.name}.`)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-outline-gold w-full text-center !py-2.5"
+                >
+                  Enquire on WhatsApp
+                </a>
               </div>
             </article>
           ))}
@@ -118,27 +76,25 @@ function Services() {
 
       <section className="relative overflow-hidden">
         <img
-          src={workWedding}
-          alt="Couple silhouetted in a candlelit chapel"
+          src={inDrone}
+          alt="Drone aerial photograph of an Indian wedding venue"
           width={1600}
           height={1000}
           loading="lazy"
-          className="h-[50vh] w-full object-cover md:h-[70vh]"
+          className="h-[44vh] w-full object-cover md:h-[58vh]"
         />
         <div className="veil absolute inset-0" />
-      </section>
-
-      <section className="px-6 py-28 md:px-12 md:py-40">
-        <div className="mx-auto max-w-[1600px]">
-          <p className="eyebrow">How we work</p>
-          <div className="mt-14 grid gap-12 md:grid-cols-4">
-            {process.map((p) => (
-              <div key={p.n}>
-                <p className="font-display text-5xl text-primary/60">{p.n}</p>
-                <h3 className="mt-5 font-display text-2xl">{p.t}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{p.d}</p>
-              </div>
-            ))}
+        <div className="absolute inset-0 flex items-center justify-center px-6 text-center">
+          <div>
+            <p className="eyebrow">Not sure what you need?</p>
+            <h2 className="mt-3 font-display text-3xl md:text-5xl">
+              We'll build a package around your functions
+            </h2>
+            <div className="mt-6">
+              <Link to="/contact" className="btn-gold">
+                Get a custom quote
+              </Link>
+            </div>
           </div>
         </div>
       </section>

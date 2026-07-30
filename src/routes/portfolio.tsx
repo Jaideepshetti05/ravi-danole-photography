@@ -1,25 +1,34 @@
 import { createFileRoute } from "@tanstack/react-router";
-import workWedding from "@/assets/work-wedding.jpg";
-import workPortrait from "@/assets/work-portrait.jpg";
-import workEditorial from "@/assets/work-editorial.jpg";
+import { useState } from "react";
+import inHero from "@/assets/in-hero.jpg";
+import inPre from "@/assets/in-prewedding.jpg";
+import inHaldi from "@/assets/in-haldi.jpg";
+import inMehendi from "@/assets/in-mehendi.jpg";
+import inReception from "@/assets/in-reception.jpg";
+import inDrone from "@/assets/in-drone.jpg";
+import inMaternity from "@/assets/in-maternity.jpg";
+import inBaby from "@/assets/in-baby.jpg";
 import workProduct from "@/assets/work-product.jpg";
-import hero from "@/assets/hero.jpg";
+import workEditorial from "@/assets/work-editorial.jpg";
+import workPortrait from "@/assets/work-portrait.jpg";
 import studio from "@/assets/studio.jpg";
+import { Lightbox, type GalleryItem } from "@/components/Lightbox";
+import { CITIES } from "@/lib/studio";
 
 export const Route = createFileRoute("/portfolio")({
   head: () => ({
     meta: [
-      { title: "Portfolio — Atelier Noir Photography" },
+      { title: "Portfolio — Wedding & Pre Wedding Photography Bangalore" },
       {
         name: "description",
         content:
-          "Selected wedding, portrait, editorial and commercial photography from the Atelier Noir studio archive.",
+          "Browse wedding, pre-wedding, haldi, mehendi, reception, maternity, baby, corporate and drone photography galleries from across Karnataka and India.",
       },
-      { property: "og:title", content: "Portfolio — Atelier Noir Photography" },
+      { property: "og:title", content: "Portfolio — Atelier Noir Photography Bangalore" },
       {
         property: "og:description",
         content:
-          "Selected wedding, portrait, editorial and commercial photography from the Atelier Noir archive.",
+          "Real Indian weddings, pre-wedding films and event galleries by Atelier Noir Studios.",
       },
       { property: "og:url", content: "/portfolio" },
     ],
@@ -28,98 +37,75 @@ export const Route = createFileRoute("/portfolio")({
   component: Portfolio,
 });
 
-const works = [
-  {
-    src: hero,
-    alt: "Bride in a silk gown in a marble hall",
-    title: "The Marble Hall",
-    meta: "Wedding · Palazzo Reale",
-    w: 1920,
-    h: 1200,
-    span: "md:col-span-2",
-  },
-  {
-    src: workPortrait,
-    alt: "Fine art black and white portrait",
-    title: "Study in Shadow",
-    meta: "Portraiture · Studio",
-    w: 1200,
-    h: 1500,
-    span: "",
-  },
-  {
-    src: workEditorial,
-    alt: "Editorial fashion photograph with flowing dark fabric",
-    title: "Noir Couture",
-    meta: "Editorial · Season IX",
-    w: 1200,
-    h: 1500,
-    span: "",
-  },
-  {
-    src: workWedding,
-    alt: "Couple in a candlelit chapel",
-    title: "Candlelight Vows",
-    meta: "Wedding · Chapel of St. Cyr",
-    w: 1600,
-    h: 1000,
-    span: "md:col-span-2",
-  },
-  {
-    src: workProduct,
-    alt: "Gold watch on dark stone",
-    title: "Calibre",
-    meta: "Commercial · Horology",
-    w: 1200,
-    h: 1500,
-    span: "",
-  },
-  {
-    src: studio,
-    alt: "Dark photography studio interior",
-    title: "The Room",
-    meta: "Studio · Rue Volney",
-    w: 1600,
-    h: 1000,
-    span: "",
-  },
+type Work = GalleryItem & { category: string; story: string };
+
+const works: Work[] = [
+  { category: "Wedding", src: inHero, alt: "Bride and groom in a candlelit mandap", title: "Ananya & Karthik", meta: "Bangalore · Taj Yeshwantpur", story: "A three-day Kannadiga wedding with 900 guests and a midnight sangeet.", w: 1920, h: 1200 },
+  { category: "Pre Wedding", src: inPre, alt: "Couple in the Coorg hills at golden hour", title: "Sneha & Rohit", meta: "Coorg · Estate Trails", story: "Sunrise in the coffee estates, shot across two hill locations.", w: 1400, h: 1000 },
+  { category: "Haldi", src: inHaldi, alt: "Bride laughing during haldi ceremony", title: "Meghana's Haldi", meta: "Mysore · Family Home", story: "Marigolds, turmeric and cousins who would not stay still.", w: 1200, h: 1500 },
+  { category: "Mehendi", src: inMehendi, alt: "Bridal mehendi with gold bangles", title: "Divya's Mehendi", meta: "Bangalore · Whitefield", story: "Twelve hours of henna, dhol and detail frames.", w: 1200, h: 1500 },
+  { category: "Reception", src: inReception, alt: "Reception stage under chandeliers", title: "Aishwarya & Nikhil", meta: "Mangalore · Ocean Pearl", story: "Grand stage lighting with a same-night highlight screening.", w: 1600, h: 1000 },
+  { category: "Drone", src: inDrone, alt: "Aerial view of a lit wedding mandap at night", title: "Temple Venue Aerials", meta: "Udupi · Krishna Mutt Road", story: "Licensed night drone coverage of the mandap reveal.", w: 1600, h: 1000 },
+  { category: "Maternity", src: inMaternity, alt: "Maternity portrait in a gold saree", title: "Waiting for You", meta: "Studio · Indiranagar", story: "A quiet studio sitting in gold silk, lit with a single source.", w: 1200, h: 1500 },
+  { category: "Baby Shoot", src: inBaby, alt: "Mother holding her baby in a studio portrait", title: "Naming Day", meta: "Studio · Indiranagar", story: "Namakarana portraits with three generations of family.", w: 1200, h: 1500 },
+  { category: "Engagement", src: workPortrait, alt: "Fine art engagement portrait", title: "The Ring Ceremony", meta: "Chennai · Hotel Ballroom", story: "Intimate engagement with 120 guests and stage portraits.", w: 1200, h: 1500 },
+  { category: "Fashion", src: workEditorial, alt: "Editorial fashion photograph", title: "Label Lookbook", meta: "Bangalore · Studio", story: "Festive couture lookbook for a homegrown label.", w: 1200, h: 1500 },
+  { category: "Product", src: workProduct, alt: "Gold watch on dark stone", title: "Jewellery Catalogue", meta: "Hyderabad · Brand Shoot", story: "Catalogue photography for a jewellery house.", w: 1200, h: 1500 },
+  { category: "Corporate", src: studio, alt: "Studio interior with lighting", title: "Annual Conference", meta: "Bangalore · Tech Park", story: "Two-day conference coverage with same-evening delivery.", w: 1600, h: 1000 },
 ];
 
+const categories = ["All", ...Array.from(new Set(works.map((w) => w.category)))];
+
 function Portfolio() {
+  const [active, setActive] = useState("All");
+  const filtered = active === "All" ? works : works.filter((w) => w.category === active);
+
   return (
     <>
-      <section className="px-6 pt-40 pb-20 md:px-12 md:pt-56">
+      <section className="px-6 pt-32 pb-8 md:px-12 md:pt-40">
         <div className="mx-auto max-w-[1600px]">
-          <p className="eyebrow">The archive</p>
-          <h1 className="mt-8 font-display text-5xl leading-[0.95] md:text-8xl">
+          <p className="eyebrow">Real events · Real families</p>
+          <h1 className="mt-3 font-display text-4xl leading-[1.02] md:text-6xl">
             Portfolio
           </h1>
-          <p className="mt-8 max-w-lg text-sm leading-relaxed text-muted-foreground">
-            A curated selection from recent commissions. Full galleries are shared
-            privately during consultation.
+          <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground">
+            Weddings, pre-weddings and celebrations across{" "}
+            <span className="text-primary">{CITIES.join(" · ")}</span>. Tap any frame to
+            open the gallery view.
           </p>
+
+          <div className="mt-7 flex flex-wrap gap-2">
+            {categories.map((c) => (
+              <button
+                key={c}
+                type="button"
+                onClick={() => setActive(c)}
+                className={`border px-4 py-2 text-[0.62rem] uppercase tracking-[0.18em] transition-colors ${
+                  active === c
+                    ? "border-primary text-primary"
+                    : "border-border text-muted-foreground hover:text-foreground"
+                }`}
+              >
+                {c}
+              </button>
+            ))}
+          </div>
         </div>
       </section>
 
-      <section className="px-6 pb-32 md:px-12">
-        <div className="mx-auto grid max-w-[1600px] gap-6 md:grid-cols-2">
-          {works.map((w) => (
-            <figure key={w.title} className={`group relative overflow-hidden ${w.span}`}>
-              <img
-                src={w.src}
-                alt={w.alt}
-                width={w.w}
-                height={w.h}
-                loading="lazy"
-                className="h-[60vh] w-full object-cover transition-transform duration-[1600ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04] md:h-[76vh]"
-              />
-              <div className="veil absolute inset-0 opacity-80" />
-              <figcaption className="absolute bottom-8 left-8 right-8">
-                <p className="eyebrow">{w.meta}</p>
-                <h2 className="mt-2 font-display text-3xl italic">{w.title}</h2>
-              </figcaption>
-            </figure>
-          ))}
+      <section className="px-6 pb-16 md:px-12">
+        <div className="mx-auto max-w-[1600px]">
+          <Lightbox items={filtered} />
+
+          <div className="mt-10 grid gap-3 md:grid-cols-3">
+            {filtered.slice(0, 3).map((w) => (
+              <article key={w.title} className="frame p-5">
+                <p className="eyebrow !text-[0.6rem]">{w.category} · {w.meta}</p>
+                <h2 className="mt-2 font-display text-2xl">{w.title}</h2>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{w.story}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
     </>

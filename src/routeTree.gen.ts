@@ -12,8 +12,10 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as PackagesRouteImport } from './routes/packages'
 import { Route as PortfolioRouteImport } from './routes/portfolio'
 import { Route as PreWeddingRouteImport } from './routes/pre-wedding'
+import { Route as ReviewsRouteImport } from './routes/reviews'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as WeddingsRouteImport } from './routes/weddings'
 
@@ -32,6 +34,11 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PackagesRoute = PackagesRouteImport.update({
+  id: '/packages',
+  path: '/packages',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PortfolioRoute = PortfolioRouteImport.update({
   id: '/portfolio',
   path: '/portfolio',
@@ -40,6 +47,11 @@ const PortfolioRoute = PortfolioRouteImport.update({
 const PreWeddingRoute = PreWeddingRouteImport.update({
   id: '/pre-wedding',
   path: '/pre-wedding',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReviewsRoute = ReviewsRouteImport.update({
+  id: '/reviews',
+  path: '/reviews',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServicesRoute = ServicesRouteImport.update({
@@ -57,8 +69,10 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/packages': typeof PackagesRoute
   '/portfolio': typeof PortfolioRoute
   '/pre-wedding': typeof PreWeddingRoute
+  '/reviews': typeof ReviewsRoute
   '/services': typeof ServicesRoute
   '/weddings': typeof WeddingsRoute
 }
@@ -66,8 +80,10 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/packages': typeof PackagesRoute
   '/portfolio': typeof PortfolioRoute
   '/pre-wedding': typeof PreWeddingRoute
+  '/reviews': typeof ReviewsRoute
   '/services': typeof ServicesRoute
   '/weddings': typeof WeddingsRoute
 }
@@ -76,8 +92,10 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/packages': typeof PackagesRoute
   '/portfolio': typeof PortfolioRoute
   '/pre-wedding': typeof PreWeddingRoute
+  '/reviews': typeof ReviewsRoute
   '/services': typeof ServicesRoute
   '/weddings': typeof WeddingsRoute
 }
@@ -87,8 +105,10 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/packages'
     | '/portfolio'
     | '/pre-wedding'
+    | '/reviews'
     | '/services'
     | '/weddings'
   fileRoutesByTo: FileRoutesByTo
@@ -96,8 +116,10 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/packages'
     | '/portfolio'
     | '/pre-wedding'
+    | '/reviews'
     | '/services'
     | '/weddings'
   id:
@@ -105,8 +127,10 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/packages'
     | '/portfolio'
     | '/pre-wedding'
+    | '/reviews'
     | '/services'
     | '/weddings'
   fileRoutesById: FileRoutesById
@@ -115,8 +139,10 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
+  PackagesRoute: typeof PackagesRoute
   PortfolioRoute: typeof PortfolioRoute
   PreWeddingRoute: typeof PreWeddingRoute
+  ReviewsRoute: typeof ReviewsRoute
   ServicesRoute: typeof ServicesRoute
   WeddingsRoute: typeof WeddingsRoute
 }
@@ -144,6 +170,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/packages': {
+      id: '/packages'
+      path: '/packages'
+      fullPath: '/packages'
+      preLoaderRoute: typeof PackagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/portfolio': {
       id: '/portfolio'
       path: '/portfolio'
@@ -156,6 +189,13 @@ declare module '@tanstack/react-router' {
       path: '/pre-wedding'
       fullPath: '/pre-wedding'
       preLoaderRoute: typeof PreWeddingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reviews': {
+      id: '/reviews'
+      path: '/reviews'
+      fullPath: '/reviews'
+      preLoaderRoute: typeof ReviewsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services': {
@@ -179,8 +219,10 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
+  PackagesRoute: PackagesRoute,
   PortfolioRoute: PortfolioRoute,
   PreWeddingRoute: PreWeddingRoute,
+  ReviewsRoute: ReviewsRoute,
   ServicesRoute: ServicesRoute,
   WeddingsRoute: WeddingsRoute,
 }

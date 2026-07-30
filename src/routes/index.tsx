@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Cinematic wedding, portrait and commercial photography from a luxury studio devoted to timeless imagery.",
+          "Cinematic wedding, portrait and commercial photography. A luxury studio crafting timeless images in light and shadow.",
       },
       { property: "og:url", content: "/" },
     ],

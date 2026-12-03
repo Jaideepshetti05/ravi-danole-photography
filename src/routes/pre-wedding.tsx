@@ -1,8 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import inPre from "@/assets/in-prewedding.jpg";
+import inPreAsset from "@/assets/in-prewedding.jpg.asset.json";
 import inMehendi from "@/assets/in-mehendi.jpg";
 import inHero from "@/assets/in-hero.jpg";
 import { waLink } from "@/lib/studio";
+
+const inPre = inPreAsset.url;
 
 export const Route = createFileRoute("/pre-wedding")({
   head: () => ({
@@ -41,7 +43,7 @@ function PreWedding() {
       <section className="relative h-[68vh] w-full overflow-hidden">
         <img
           src={inPre}
-          alt="Indian couple during a pre-wedding shoot in the Coorg hills at golden hour"
+          alt="Indian couple embracing during a pre-wedding shoot by a misty lake in the Western Ghats"
           width={1400}
           height={1000}
           className="slow-zoom absolute inset-0 h-full w-full object-cover"

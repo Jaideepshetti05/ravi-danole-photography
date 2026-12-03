@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import inHero from "@/assets/in-hero.jpg";
-import inPre from "@/assets/in-prewedding.jpg";
+import inPreAsset from "@/assets/in-prewedding.jpg.asset.json";
 import inHaldi from "@/assets/in-haldi.jpg";
 import inMehendi from "@/assets/in-mehendi.jpg";
 import inReception from "@/assets/in-reception.jpg";
@@ -15,6 +15,8 @@ import {
   BOOKING_STEPS,
   CITIES,
 } from "@/lib/studio";
+
+const inPre = inPreAsset.url;
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -65,7 +67,7 @@ export const Route = createFileRoute("/")({
 
 const categories = [
   { img: inHero, title: "Wedding", meta: "Bangalore · Taj Yeshwantpur", h: 1200, w: 1920 },
-  { img: inPre, title: "Pre Wedding", meta: "Coorg · Estate Trails", h: 1000, w: 1400 },
+  { img: inPre, title: "Pre Wedding", meta: "Coorg · Lakeside Morning", h: 1472, w: 1104 },
   { img: inHaldi, title: "Haldi", meta: "Mysore · Home Ceremony", h: 1500, w: 1200 },
   { img: inMehendi, title: "Mehendi", meta: "Bangalore · Whitefield", h: 1500, w: 1200 },
   { img: inReception, title: "Reception", meta: "Mangalore · Ocean Pearl", h: 1000, w: 1600 },

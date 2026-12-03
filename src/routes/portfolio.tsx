@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import inHero from "@/assets/in-hero.jpg";
-import inPre from "@/assets/in-prewedding.jpg";
+import inPreAsset from "@/assets/in-prewedding.jpg.asset.json";
 import inHaldi from "@/assets/in-haldi.jpg";
 import inMehendi from "@/assets/in-mehendi.jpg";
 import inReception from "@/assets/in-reception.jpg";
@@ -14,6 +14,8 @@ import workPortrait from "@/assets/work-portrait.jpg";
 import studio from "@/assets/studio.jpg";
 import { Lightbox, type GalleryItem } from "@/components/Lightbox";
 import { CITIES } from "@/lib/studio";
+
+const inPre = inPreAsset.url;
 
 export const Route = createFileRoute("/portfolio")({
   head: () => ({
@@ -41,7 +43,7 @@ type Work = GalleryItem & { category: string; story: string };
 
 const works: Work[] = [
   { category: "Wedding", src: inHero, alt: "Bride and groom in a candlelit mandap", title: "Ananya & Karthik", meta: "Bangalore · Taj Yeshwantpur", story: "A three-day Kannadiga wedding with 900 guests and a midnight sangeet.", w: 1920, h: 1200 },
-  { category: "Pre Wedding", src: inPre, alt: "Couple in the Coorg hills at golden hour", title: "Sneha & Rohit", meta: "Coorg · Estate Trails", story: "Sunrise in the coffee estates, shot across two hill locations.", w: 1400, h: 1000 },
+  { category: "Pre Wedding", src: inPre, alt: "Couple embracing by a misty lake in the Western Ghats", title: "Sneha & Rohit", meta: "Coorg · Lakeside Morning", story: "Soft monsoon light by the lake, shot at first light.", w: 1104, h: 1472 },
   { category: "Haldi", src: inHaldi, alt: "Bride laughing during haldi ceremony", title: "Meghana's Haldi", meta: "Mysore · Family Home", story: "Marigolds, turmeric and cousins who would not stay still.", w: 1200, h: 1500 },
   { category: "Mehendi", src: inMehendi, alt: "Bridal mehendi with gold bangles", title: "Divya's Mehendi", meta: "Bangalore · Whitefield", story: "Twelve hours of henna, dhol and detail frames.", w: 1200, h: 1500 },
   { category: "Reception", src: inReception, alt: "Reception stage under chandeliers", title: "Aishwarya & Nikhil", meta: "Mangalore · Ocean Pearl", story: "Grand stage lighting with a same-night highlight screening.", w: 1600, h: 1000 },

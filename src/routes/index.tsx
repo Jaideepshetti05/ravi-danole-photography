@@ -23,7 +23,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Award-winning wedding photographer in Bangalore. Cinematic wedding films, pre-wedding shoots and drone coverage across Karnataka & India. Packages from ₹25,000.",
+          "Award-winning wedding photographer in Bangalore. Cinematic wedding films, pre-wedding shoots and drone coverage across Karnataka & India. Packages from ₹20,000.",
       },
       { property: "og:title", content: "Wedding Photographer in Bangalore | Ravi Danole Photography" },
       {
@@ -168,7 +168,7 @@ function Home() {
         <div className="mx-auto max-w-[1600px]">
           <p className="eyebrow">Transparent pricing</p>
           <h2 className="mt-3 font-display text-3xl md:text-5xl">
-            Packages starting at <span className="gold-text">₹25,000</span>
+            Packages starting at <span className="gold-text">₹20,000</span>
           </h2>
           <div className="mt-8 grid gap-3 md:grid-cols-4">
             {PACKAGES.map((p) => (

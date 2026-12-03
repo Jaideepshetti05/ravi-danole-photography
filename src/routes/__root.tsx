@@ -86,15 +86,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. 4.9★ Google rating, packages from ₹25,000.",
+          "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. 4.9★ Google rating, packages from ₹20,000.",
       },
       { property: "og:site_name", content: "Ravi Danole Photography" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "Ravi Danole Photography — Wedding Photographer in Bangalore" },
       { name: "twitter:title", content: "Ravi Danole Photography — Wedding Photographer in Bangalore" },
-      { property: "og:description", content: "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. Packages from ₹25,000." },
-      { name: "twitter:description", content: "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. Packages from ₹25,000." },
+      { property: "og:description", content: "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. Packages from ₹20,000." },
+      { name: "twitter:description", content: "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. Packages from ₹20,000." },
 
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f1f2e781-bcd7-4c93-a7ab-6b666b78e3fe/id-preview-59069c68--c05b4c57-fe46-4a52-b542-bd72b37cd065.lovable.app-1785416104113.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f1f2e781-bcd7-4c93-a7ab-6b666b78e3fe/id-preview-59069c68--c05b4c57-fe46-4a52-b542-bd72b37cd065.lovable.app-1785416104113.png" },

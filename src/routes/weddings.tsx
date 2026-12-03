@@ -13,7 +13,7 @@ export const Route = createFileRoute("/weddings")({
       {
         name: "description",
         content:
-          "Luxury wedding photography in Bangalore, Mysore, Mangalore and Coorg. Candid coverage, 4K cinematic films, drone and premium albums from ₹45,000.",
+          "Luxury wedding photography in Bangalore, Mysore, Mangalore and Coorg. Candid coverage, 4K cinematic films, drone and premium albums from ₹35,000.",
       },
       { property: "og:title", content: "Wedding Photography — Ravi Danole Photography Bangalore" },
       {

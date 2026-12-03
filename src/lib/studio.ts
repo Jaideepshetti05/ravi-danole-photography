@@ -42,7 +42,7 @@ export const CITIES = [
 export const PACKAGES = [
   {
     name: "Silver",
-    price: "₹25,000",
+    price: "₹20,000",
     note: "Single day · 1 photographer",
     includes: [
       "1 photographer, 8 hours",
@@ -53,7 +53,7 @@ export const PACKAGES = [
   },
   {
     name: "Gold",
-    price: "₹45,000",
+    price: "₹35,000",
     note: "Single day · Photo + Video",
     includes: [
       "2 photographers + 1 cinematographer",
@@ -66,7 +66,7 @@ export const PACKAGES = [
   },
   {
     name: "Platinum",
-    price: "₹75,000",
+    price: "₹60,000",
     note: "Two days · Full team",
     includes: [
       "Full crew, 2 event days",
@@ -93,7 +93,7 @@ export const PACKAGES = [
 ];
 
 export const SERVICES = [
-  { name: "Wedding Photography", price: "₹45,000", duration: "Full day", deliverables: "600+ photos, album, online gallery", desc: "Candid and traditional coverage of every ritual, from muhurtham to vidaai." },
+  { name: "Wedding Photography", price: "₹35,000", duration: "Full day", deliverables: "600+ photos, album, online gallery", desc: "Candid and traditional coverage of every ritual, from muhurtham to vidaai." },
   { name: "Pre Wedding Photography", price: "₹20,000", duration: "1 day", deliverables: "80 edited photos + reel", desc: "Story-led outdoor shoots in Coorg, Goa, Hampi or a Bangalore rooftop." },
   { name: "Engagement Photography", price: "₹18,000", duration: "6 hours", deliverables: "250+ photos", desc: "Ring ceremony coverage with family portraits and stage moments." },
   { name: "Haldi & Mehendi", price: "₹15,000", duration: "5 hours", deliverables: "200+ photos", desc: "Bright, joyful documentary coverage of the most emotional mornings." },

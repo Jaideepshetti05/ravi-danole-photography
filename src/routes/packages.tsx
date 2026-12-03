@@ -9,7 +9,7 @@ export const Route = createFileRoute("/packages")({
       {
         name: "description",
         content:
-          "Transparent wedding photography pricing in Bangalore — Silver ₹25,000, Gold ₹45,000, Platinum ₹75,000 and custom Luxury packages with drone, films and albums.",
+          "Transparent wedding photography pricing in Bangalore — Silver ₹20,000, Gold ₹35,000, Platinum ₹60,000 and custom Luxury packages with drone, films and albums.",
       },
       { property: "og:title", content: "Photography Packages & Pricing — Ravi Danole Photography" },
       {

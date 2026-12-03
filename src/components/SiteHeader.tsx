@@ -33,7 +33,6 @@ export function SiteHeader() {
     >
       <div className="hidden border-b border-border/60 bg-ink/80 px-6 py-1.5 text-[0.6rem] uppercase tracking-[0.24em] text-muted-foreground md:block md:px-12">
         <div className="mx-auto flex max-w-[1600px] items-center justify-between">
-          <span className="text-primary">★ 4.9 Google Rating · 500+ Happy Couples</span>
           <span className="flex items-center gap-6">
             <a href={STUDIO.phoneHref} className="hover:text-primary">
               {STUDIO.phone}
@@ -52,9 +51,11 @@ export function SiteHeader() {
 
       <div className="mx-auto grid max-w-[1600px] grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-3 md:gap-6 md:px-12 md:py-3.5">
         <Link to="/" className="min-w-0">
-          <span className="block truncate font-display text-base tracking-[0.24em] uppercase md:text-lg md:tracking-[0.3em]">
-            Ravi Danole<span className="text-primary"> Photography</span>
-          </span>
+          <img
+            src="/logo.png"
+            alt={STUDIO.name}
+            className="block h-14 w-auto object-contain brightness-0 invert md:h-16"
+          />
           <span className="mt-0.5 hidden truncate text-[0.5rem] tracking-[0.32em] uppercase text-muted-foreground sm:block">
             {STUDIO.tagline}
           </span>

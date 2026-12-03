@@ -6,9 +6,11 @@ export function SiteFooter() {
     <footer className="border-t border-border px-6 pb-24 pt-14 md:px-12 md:pb-14">
       <div className="mx-auto grid max-w-[1600px] gap-10 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
         <div>
-          <p className="font-display text-2xl tracking-[0.18em] uppercase">
-            Ravi Danole<span className="text-primary"> Photography</span>
-          </p>
+          <img
+            src="/logo.png"
+            alt={STUDIO.name}
+            className="h-20 w-auto object-contain brightness-0 invert"
+          />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
             Luxury wedding, pre-wedding and event photography studio in Bengaluru,
             covering Karnataka and destination weddings across India.

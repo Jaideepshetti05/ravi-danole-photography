@@ -10,13 +10,13 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Ravi Danole Photography is a Bangalore-based photography team with 10+ years and 1000+ Indian weddings and events covered across Karnataka and India.",
+          "Ravi Danole Photography is a Bangalore-based photography team with 5+ years and 500+ Indian weddings and events covered across Karnataka and India.",
       },
       { property: "og:title", content: "About Ravi Danole Photography, Bangalore" },
       {
         property: "og:description",
         content:
-          "A Bengaluru photography studio documenting Indian weddings, families and brands since 2014.",
+          "A Bengaluru photography studio documenting Indian weddings, families and brands since 2020.",
       },
       { property: "og:url", content: "/about" },
     ],
@@ -44,8 +44,8 @@ function About() {
               <span className="italic gold-text">family stories</span>
             </h1>
             <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-              We started in 2014 with one camera and a Kannadiga wedding in Malleshwaram.
-              Ten years later, our team of photographers, cinematographers and editors has
+              We started in 2020 with one camera and a Kannadiga wedding in Belgavi.
+              Five years later, our team of photographers, cinematographers and editors has
               covered more than a thousand events — from intimate namakarana ceremonies to
               three-day destination weddings in Goa and Udaipur.
             </p>

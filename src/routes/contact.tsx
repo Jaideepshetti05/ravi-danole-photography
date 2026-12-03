@@ -162,7 +162,7 @@ Details: ${form.message}`;
                       required
                       pattern="[0-9+ ]{10,15}"
                       maxLength={15}
-                      placeholder="+91 98450 12345"
+                      placeholder="+91 9XXXX XXXXX"
                       value={form.phone}
                       onChange={set("phone")}
                       className="field mt-3"

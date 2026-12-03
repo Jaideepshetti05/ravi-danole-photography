@@ -1,9 +1,9 @@
 export const STUDIO = {
   name: "Ravi Danole Photography",
   tagline: "Wedding & Cinematic Photography · Belagavi",
-  phone: "+91 98450 12345",
-  phoneHref: "tel:+919845012345",
-  whatsappNumber: "919845012345",
+  phone: "+91 70903 10648",
+  phoneHref: "tel:+917090310648",
+  whatsappNumber: "917090310648",
   email: "hello@ateliernoir.in",
   address: "Ugar Khurd, Tq. Kagwad, Dist. Belagavi, Karnataka 591316",
   hours: "Mon – Sun · 9:00 AM – 9:00 PM",

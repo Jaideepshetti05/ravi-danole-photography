@@ -84,7 +84,7 @@ export function SiteFooter() {
       </div>
 
       <div className="mx-auto mt-10 flex max-w-[1600px] flex-col gap-2 border-t border-border pt-6 text-[0.62rem] uppercase tracking-[0.22em] text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-        <span>© {new Date().getFullYear()} Ravi Danole Photography, Bengaluru</span>
+        <span>© {new Date().getFullYear()} Ravi Danole Photography, Belagavi</span>
         <span>Wedding Photographer in Bangalore · Karnataka · India</span>
       </div>
     </footer>

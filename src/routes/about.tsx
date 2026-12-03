@@ -6,7 +6,7 @@ import { STUDIO, WHY_US, CITIES } from "@/lib/studio";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Ravi Danole Photography — Photography Studio in Indiranagar, Bangalore" },
+      { title: "About Ravi Danole Photography — Photography Studio in Ugar Khurd, Belagavi" },
       {
         name: "description",
         content:
@@ -66,7 +66,7 @@ function About() {
           </div>
           <img
             src={studio}
-            alt="Ravi Danole Photography photography studio interior in Indiranagar, Bangalore"
+            alt="Ravi Danole Photography photography studio interior in Ugar Khurd, Belagavi"
             width={1600}
             height={1000}
             loading="lazy"

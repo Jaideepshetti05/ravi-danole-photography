@@ -45,8 +45,8 @@ export const Route = createFileRoute("/")({
           telephone: STUDIO.phone,
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Prestige Arcade, 100 Feet Road, Indiranagar",
-            addressLocality: "Bengaluru",
+            streetAddress: "Ugar Khurd, Tq. Kagwad", postalCode: "591316",
+            addressLocality: "Belagavi",
             addressRegion: "Karnataka",
             addressCountry: "IN",
           },
@@ -70,8 +70,8 @@ const categories = [
   { img: inMehendi, title: "Mehendi", meta: "Bangalore · Whitefield", h: 1500, w: 1200 },
   { img: inReception, title: "Reception", meta: "Mangalore · Ocean Pearl", h: 1000, w: 1600 },
   { img: inDrone, title: "Drone", meta: "Udupi · Temple Venue", h: 1000, w: 1600 },
-  { img: inMaternity, title: "Maternity", meta: "Studio · Indiranagar", h: 1500, w: 1200 },
-  { img: inBaby, title: "Baby & Naming", meta: "Studio · Indiranagar", h: 1500, w: 1200 },
+  { img: inMaternity, title: "Maternity", meta: "Studio · Ugar Khurd", h: 1500, w: 1200 },
+  { img: inBaby, title: "Baby & Naming", meta: "Studio · Ugar Khurd", h: 1500, w: 1200 },
 ];
 
 function Home() {

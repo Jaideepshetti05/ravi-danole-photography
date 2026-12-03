@@ -9,7 +9,7 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Check your wedding date with Ravi Danole Photography, Indiranagar Bangalore. Call, WhatsApp or send an enquiry — we reply within an hour, 9 AM to 9 PM.",
+          "Check your wedding date with Ravi Danole Photography, Ugar Khurd, Belagavi. Call, WhatsApp or send an enquiry — we reply within an hour, 9 AM to 9 PM.",
       },
       { property: "og:title", content: "Contact Ravi Danole Photography, Bangalore" },
       {

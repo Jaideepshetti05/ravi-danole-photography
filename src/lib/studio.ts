@@ -1,17 +1,17 @@
 export const STUDIO = {
   name: "Ravi Danole Photography",
-  tagline: "Wedding & Cinematic Photography · Bengaluru",
+  tagline: "Wedding & Cinematic Photography · Belagavi",
   phone: "+91 98450 12345",
   phoneHref: "tel:+919845012345",
   whatsappNumber: "919845012345",
   email: "hello@ateliernoir.in",
-  address: "3rd Floor, Prestige Arcade, 100 Feet Road, Indiranagar, Bengaluru 560038",
+  address: "Ugar Khurd, Tq. Kagwad, Dist. Belagavi, Karnataka 591316",
   hours: "Mon – Sun · 9:00 AM – 9:00 PM",
   instagram: "https://instagram.com",
   youtube: "https://youtube.com",
   facebook: "https://facebook.com",
   mapsEmbed:
-    "https://www.google.com/maps?q=Indiranagar,Bengaluru&output=embed",
+    "https://www.google.com/maps?q=Ugar+Khurd,Kagwad,Belagavi,Karnataka+591316&output=embed",
 };
 
 export function waLink(message: string) {

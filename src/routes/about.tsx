@@ -6,13 +6,13 @@ import { STUDIO, WHY_US, CITIES } from "@/lib/studio";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Atelier Noir — Photography Studio in Indiranagar, Bangalore" },
+      { title: "About Ravi Danole Photography — Photography Studio in Indiranagar, Bangalore" },
       {
         name: "description",
         content:
-          "Atelier Noir Studios is a Bangalore-based photography team with 10+ years and 1000+ Indian weddings and events covered across Karnataka and India.",
+          "Ravi Danole Photography is a Bangalore-based photography team with 10+ years and 1000+ Indian weddings and events covered across Karnataka and India.",
       },
-      { property: "og:title", content: "About Atelier Noir Studios, Bangalore" },
+      { property: "og:title", content: "About Ravi Danole Photography, Bangalore" },
       {
         property: "og:description",
         content:
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/about")({
 });
 
 const team = [
-  { n: "Aravind Rao", r: "Founder & Lead Photographer", d: "Shoots candid; 600+ weddings across South India." },
+  { n: "Ravi Danole", r: "Founder & Lead Photographer", d: "Shoots candid; 600+ weddings across South India." },
   { n: "Nisha Menon", r: "Creative Director", d: "Plans every ritual, styling and album layout." },
   { n: "Vikram Shetty", r: "Cinematographer", d: "4K films, sync sound and story-led edits." },
   { n: "Tejas Kumar", r: "Drone Pilot & Editor", d: "DGCA-licensed pilot and colour grading lead." },
@@ -66,7 +66,7 @@ function About() {
           </div>
           <img
             src={studio}
-            alt="Atelier Noir photography studio interior in Indiranagar, Bangalore"
+            alt="Ravi Danole Photography photography studio interior in Indiranagar, Bangalore"
             width={1600}
             height={1000}
             loading="lazy"

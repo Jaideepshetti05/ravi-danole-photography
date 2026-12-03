@@ -4,13 +4,13 @@ import { REVIEWS, TRUST, waLink } from "@/lib/studio";
 export const Route = createFileRoute("/reviews")({
   head: () => ({
     meta: [
-      { title: "Client Reviews — Wedding Photographer Bangalore | Atelier Noir" },
+      { title: "Client Reviews — Wedding Photographer Bangalore | Ravi Danole Photography" },
       {
         name: "description",
         content:
-          "Read 500+ client reviews for Atelier Noir Studios — 4.9★ on Google for wedding, pre-wedding and event photography across Bangalore and Karnataka.",
+          "Read 500+ client reviews for Ravi Danole Photography — 4.9★ on Google for wedding, pre-wedding and event photography across Bangalore and Karnataka.",
       },
-      { property: "og:title", content: "Client Reviews — Atelier Noir Studios" },
+      { property: "og:title", content: "Client Reviews — Ravi Danole Photography" },
       {
         property: "og:description",
         content: "4.9★ Google rating from 500+ couples across Karnataka and India.",
@@ -64,7 +64,7 @@ function Reviews() {
           </h2>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <a
-              href={waLink("Hi Atelier Noir, I read your reviews and want a quote.")}
+              href={waLink("Hi Ravi Danole Photography, I read your reviews and want a quote.")}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-gold"

@@ -5,13 +5,13 @@ import { STUDIO, waLink, SERVICES, CITIES } from "@/lib/studio";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact & Book — Wedding Photographer Bangalore | Atelier Noir" },
+      { title: "Contact & Book — Wedding Photographer Bangalore | Ravi Danole Photography" },
       {
         name: "description",
         content:
-          "Check your wedding date with Atelier Noir Studios, Indiranagar Bangalore. Call, WhatsApp or send an enquiry — we reply within an hour, 9 AM to 9 PM.",
+          "Check your wedding date with Ravi Danole Photography, Indiranagar Bangalore. Call, WhatsApp or send an enquiry — we reply within an hour, 9 AM to 9 PM.",
       },
-      { property: "og:title", content: "Contact Atelier Noir Studios, Bangalore" },
+      { property: "og:title", content: "Contact Ravi Danole Photography, Bangalore" },
       {
         property: "og:description",
         content:
@@ -80,7 +80,7 @@ Details: ${form.message}`;
                 Call {STUDIO.phone}
               </a>
               <a
-                href={waLink("Hi Atelier Noir, I want to check availability for my date.")}
+                href={waLink("Hi Ravi Danole Photography, I want to check availability for my date.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-outline-gold"
@@ -105,7 +105,7 @@ Details: ${form.message}`;
             </dl>
 
             <iframe
-              title="Atelier Noir Studios location on Google Maps"
+              title="Ravi Danole Photography location on Google Maps"
               src={STUDIO.mapsEmbed}
               loading="lazy"
               className="frame mt-8 h-[280px] w-full"

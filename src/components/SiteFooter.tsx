@@ -7,7 +7,7 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-[1600px] gap-10 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
         <div>
           <p className="font-display text-2xl tracking-[0.18em] uppercase">
-            Atelier<span className="text-primary"> Noir</span>
+            Ravi Danole<span className="text-primary"> Photography</span>
           </p>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
             Luxury wedding, pre-wedding and event photography studio in Bengaluru,
@@ -15,7 +15,7 @@ export function SiteFooter() {
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a
-              href={waLink("Hi Atelier Noir, I'd like to enquire.")}
+              href={waLink("Hi Ravi Danole Photography, I'd like to enquire.")}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-gold !px-6 !py-2.5"
@@ -84,7 +84,7 @@ export function SiteFooter() {
       </div>
 
       <div className="mx-auto mt-10 flex max-w-[1600px] flex-col gap-2 border-t border-border pt-6 text-[0.62rem] uppercase tracking-[0.22em] text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-        <span>© {new Date().getFullYear()} Atelier Noir Studios, Bengaluru</span>
+        <span>© {new Date().getFullYear()} Ravi Danole Photography, Bengaluru</span>
         <span>Wedding Photographer in Bangalore · Karnataka · India</span>
       </div>
     </footer>

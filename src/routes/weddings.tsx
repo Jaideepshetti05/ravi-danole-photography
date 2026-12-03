@@ -9,13 +9,13 @@ import { STUDIO, waLink, CITIES, PACKAGES } from "@/lib/studio";
 export const Route = createFileRoute("/weddings")({
   head: () => ({
     meta: [
-      { title: "Best Wedding Photographer Karnataka | Atelier Noir Bangalore" },
+      { title: "Best Wedding Photographer Karnataka | Ravi Danole Photography Bangalore" },
       {
         name: "description",
         content:
           "Luxury wedding photography in Bangalore, Mysore, Mangalore and Coorg. Candid coverage, 4K cinematic films, drone and premium albums from ₹45,000.",
       },
-      { property: "og:title", content: "Wedding Photography — Atelier Noir Bangalore" },
+      { property: "og:title", content: "Wedding Photography — Ravi Danole Photography Bangalore" },
       {
         property: "og:description",
         content:
@@ -80,7 +80,7 @@ function Weddings() {
                 <div className="relative overflow-hidden">
                   <img
                     src={r.img}
-                    alt={`${r.t} photography by Atelier Noir`}
+                    alt={`${r.t} photography by Ravi Danole Photography`}
                     width={r.w}
                     height={r.h}
                     loading="lazy"

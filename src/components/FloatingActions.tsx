@@ -6,7 +6,7 @@ export function FloatingActions() {
     <>
       {/* Desktop floating WhatsApp */}
       <a
-        href={waLink("Hi Atelier Noir, I'd like to check availability for my event.")}
+        href={waLink("Hi Ravi Danole Photography, I'd like to check availability for my event.")}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
@@ -26,7 +26,7 @@ export function FloatingActions() {
           Call
         </a>
         <a
-          href={waLink("Hi Atelier Noir, I'd like to check availability for my event.")}
+          href={waLink("Hi Ravi Danole Photography, I'd like to check availability for my event.")}
           target="_blank"
           rel="noopener noreferrer"
           className="border-x border-border py-3.5 text-center text-[0.65rem] uppercase tracking-[0.2em] text-primary"

@@ -1,5 +1,5 @@
 export const STUDIO = {
-  name: "Atelier Noir",
+  name: "Ravi Danole Photography",
   tagline: "Wedding & Cinematic Photography · Bengaluru",
   phone: "+91 98450 12345",
   phoneHref: "tel:+919845012345",

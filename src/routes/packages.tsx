@@ -5,13 +5,13 @@ import inReception from "@/assets/in-reception.jpg";
 export const Route = createFileRoute("/packages")({
   head: () => ({
     meta: [
-      { title: "Wedding Photography Packages & Price in Bangalore | Atelier Noir" },
+      { title: "Wedding Photography Packages & Price in Bangalore | Ravi Danole Photography" },
       {
         name: "description",
         content:
           "Transparent wedding photography pricing in Bangalore — Silver ₹25,000, Gold ₹45,000, Platinum ₹75,000 and custom Luxury packages with drone, films and albums.",
       },
-      { property: "og:title", content: "Photography Packages & Pricing — Atelier Noir" },
+      { property: "og:title", content: "Photography Packages & Pricing — Ravi Danole Photography" },
       {
         property: "og:description",
         content:
@@ -84,7 +84,7 @@ function Packages() {
               </ul>
               <div className="mt-7">
                 <a
-                  href={waLink(`Hi Atelier Noir, I'm interested in the ${p.name} package.`)}
+                  href={waLink(`Hi Ravi Danole Photography, I'm interested in the ${p.name} package.`)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={p.featured ? "btn-gold w-full text-center" : "btn-outline-gold w-full text-center"}

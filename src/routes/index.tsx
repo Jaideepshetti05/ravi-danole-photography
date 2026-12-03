@@ -19,13 +19,13 @@ import {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Wedding Photographer in Bangalore | Atelier Noir Studios" },
+      { title: "Wedding Photographer in Bangalore | Ravi Danole Photography" },
       {
         name: "description",
         content:
           "Award-winning wedding photographer in Bangalore. Cinematic wedding films, pre-wedding shoots and drone coverage across Karnataka & India. Packages from ₹25,000.",
       },
-      { property: "og:title", content: "Wedding Photographer in Bangalore | Atelier Noir" },
+      { property: "og:title", content: "Wedding Photographer in Bangalore | Ravi Danole Photography" },
       {
         property: "og:description",
         content:
@@ -40,7 +40,7 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          name: "Atelier Noir Studios",
+          name: "Ravi Danole Photography",
           image: "https://photo-pro-place.lovable.app/favicon.ico",
           telephone: STUDIO.phone,
           address: {
@@ -102,7 +102,7 @@ function Home() {
                 Book Now
               </Link>
               <a
-                href={waLink("Hi Atelier Noir, I want to check your availability.")}
+                href={waLink("Hi Ravi Danole Photography, I want to check your availability.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-outline-gold"
@@ -291,7 +291,7 @@ function Home() {
               >
                 <img
                   src={img}
-                  alt="Instagram reel thumbnail from Atelier Noir"
+                  alt="Instagram reel thumbnail from Ravi Danole Photography"
                   width={1200}
                   height={1500}
                   loading="lazy"
@@ -315,7 +315,7 @@ function Home() {
           </h2>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <a
-              href={waLink("Hi Atelier Noir, please check availability for my wedding date.")}
+              href={waLink("Hi Ravi Danole Photography, please check availability for my wedding date.")}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-gold"

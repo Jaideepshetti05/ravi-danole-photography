@@ -39,7 +39,7 @@ export function SiteHeader() {
               {STUDIO.phone}
             </a>
             <a
-              href={waLink("Hi Atelier Noir, I want to enquire about photography.")}
+              href={waLink("Hi Ravi Danole Photography, I want to enquire about photography.")}
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-primary"
@@ -53,7 +53,7 @@ export function SiteHeader() {
       <div className="mx-auto grid max-w-[1600px] grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-3 md:gap-6 md:px-12 md:py-3.5">
         <Link to="/" className="min-w-0">
           <span className="block truncate font-display text-base tracking-[0.24em] uppercase md:text-lg md:tracking-[0.3em]">
-            Atelier<span className="text-primary"> Noir</span>
+            Ravi Danole<span className="text-primary"> Photography</span>
           </span>
           <span className="mt-0.5 hidden truncate text-[0.5rem] tracking-[0.32em] uppercase text-muted-foreground sm:block">
             {STUDIO.tagline}

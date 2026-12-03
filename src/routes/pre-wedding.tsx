@@ -13,7 +13,7 @@ export const Route = createFileRoute("/pre-wedding")({
         content:
           "Cinematic pre-wedding and engagement photography from Bangalore. Coorg, Goa, Hampi, Mysore and rooftop city shoots from ₹20,000 with reels included.",
       },
-      { property: "og:title", content: "Pre Wedding Photography Bangalore — Atelier Noir" },
+      { property: "og:title", content: "Pre Wedding Photography Bangalore — Ravi Danole Photography" },
       {
         property: "og:description",
         content:

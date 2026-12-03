@@ -5,13 +5,13 @@ import inDrone from "@/assets/in-drone.jpg";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Photography Services in Bangalore — Wedding, Baby, Corporate | Atelier Noir" },
+      { title: "Photography Services in Bangalore — Wedding, Baby, Corporate | Ravi Danole Photography" },
       {
         name: "description",
         content:
           "Wedding, pre-wedding, engagement, haldi, mehendi, maternity, baby, birthday, corporate, product and drone photography in Bangalore with clear INR pricing.",
       },
-      { property: "og:title", content: "Photography Services in Bangalore — Atelier Noir" },
+      { property: "og:title", content: "Photography Services in Bangalore — Ravi Danole Photography" },
       {
         property: "og:description",
         content:
@@ -61,7 +61,7 @@ function Services() {
               </dl>
               <div className="mt-5">
                 <a
-                  href={waLink(`Hi Atelier Noir, I'd like a quote for ${s.name}.`)}
+                  href={waLink(`Hi Ravi Danole Photography, I'd like a quote for ${s.name}.`)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-outline-gold w-full text-center !py-2.5"

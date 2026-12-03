@@ -82,17 +82,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Atelier Noir Studios — Wedding Photographer in Bangalore" },
+      { title: "Ravi Danole Photography — Wedding Photographer in Bangalore" },
       {
         name: "description",
         content:
           "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. 4.9★ Google rating, packages from ₹25,000.",
       },
-      { property: "og:site_name", content: "Atelier Noir Studios" },
+      { property: "og:site_name", content: "Ravi Danole Photography" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:title", content: "Atelier Noir Studios — Wedding Photographer in Bangalore" },
-      { name: "twitter:title", content: "Atelier Noir Studios — Wedding Photographer in Bangalore" },
+      { property: "og:title", content: "Ravi Danole Photography — Wedding Photographer in Bangalore" },
+      { name: "twitter:title", content: "Ravi Danole Photography — Wedding Photographer in Bangalore" },
       { property: "og:description", content: "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. Packages from ₹25,000." },
       { name: "twitter:description", content: "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. Packages from ₹25,000." },
 

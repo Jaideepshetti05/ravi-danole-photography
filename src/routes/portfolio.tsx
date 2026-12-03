@@ -24,11 +24,11 @@ export const Route = createFileRoute("/portfolio")({
         content:
           "Browse wedding, pre-wedding, haldi, mehendi, reception, maternity, baby, corporate and drone photography galleries from across Karnataka and India.",
       },
-      { property: "og:title", content: "Portfolio — Atelier Noir Photography Bangalore" },
+      { property: "og:title", content: "Portfolio — Ravi Danole Photography Bangalore" },
       {
         property: "og:description",
         content:
-          "Real Indian weddings, pre-wedding films and event galleries by Atelier Noir Studios.",
+          "Real Indian weddings, pre-wedding films and event galleries by Ravi Danole Photography.",
       },
       { property: "og:url", content: "/portfolio" },
     ],

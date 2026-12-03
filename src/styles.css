@@ -247,3 +247,7 @@
 @utility slow-zoom {
   animation: slow-zoom 14s var(--ease-silk) both;
 }
+
+#lovable-badge {
+  display: none !important;
+}

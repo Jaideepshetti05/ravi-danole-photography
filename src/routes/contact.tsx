@@ -100,7 +100,7 @@ Details: ${form.message}`;
               </div>
               <div>
                 <dt className="eyebrow">Email</dt>
-                <dd className="mt-1.5 text-muted-foreground">{STUDIO.email}</dd>
+                <dd className="mt-1.5 text-muted-foreground"><a href={`mailto:${STUDIO.email}`} className="hover:text-primary">{STUDIO.email}</a></dd>
               </div>
             </dl>
 

@@ -4,7 +4,7 @@ export const STUDIO = {
   phone: "+91 70903 10648",
   phoneHref: "tel:+917090310648",
   whatsappNumber: "917090310648",
-  email: "hello@ateliernoir.in",
+  email: "ravidanole@gmail.com",
   address: "Ugar Khurd, Tq. Kagwad, Dist. Belagavi, Karnataka 591316",
   hours: "Mon – Sun · 9:00 AM – 9:00 PM",
   instagram: "https://instagram.com",

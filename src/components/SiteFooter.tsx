@@ -67,7 +67,7 @@ export function SiteFooter() {
                 {STUDIO.phone}
               </a>
             </li>
-            <li>{STUDIO.email}</li>
+            <li><a href={`mailto:${STUDIO.email}`} className="hover:text-primary">{STUDIO.email}</a></li>
           </ul>
           <div className="mt-5 flex gap-4 text-[0.65rem] uppercase tracking-[0.2em] text-primary">
             <a href={STUDIO.instagram} target="_blank" rel="noopener noreferrer">

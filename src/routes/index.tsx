@@ -266,7 +266,7 @@ function Home() {
         <div className="mx-auto max-w-[1600px]">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="eyebrow">@ateliernoir.in</p>
+              <p className="eyebrow">@ravidanolephotography</p>
               <h2 className="mt-3 font-display text-3xl md:text-5xl">
                 Latest reels & behind the scenes
               </h2>

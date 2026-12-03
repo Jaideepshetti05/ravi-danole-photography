@@ -7,7 +7,6 @@ import inReception from "@/assets/in-reception.jpg";
 import inDrone from "@/assets/in-drone.jpg";
 import inMaternity from "@/assets/in-maternity.jpg";
 import inBaby from "@/assets/in-baby.jpg";
-import { TrustBar } from "@/components/TrustBar";
 import {
   STUDIO,
   waLink,
@@ -118,8 +117,6 @@ function Home() {
           </div>
         </div>
       </section>
-
-      <TrustBar />
 
       {/* Categories */}
       <section className="px-6 py-14 md:px-12 md:py-20">

@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { REVIEWS, TRUST, waLink } from "@/lib/studio";
-import { TrustBar } from "@/components/TrustBar";
 
 export const Route = createFileRoute("/reviews")({
   head: () => ({
@@ -34,8 +33,6 @@ function Reviews() {
           </h1>
         </div>
       </section>
-
-      <TrustBar />
 
       <section className="px-6 py-14 md:px-12">
         <div className="mx-auto grid max-w-[1600px] gap-3 md:grid-cols-2 lg:grid-cols-3">

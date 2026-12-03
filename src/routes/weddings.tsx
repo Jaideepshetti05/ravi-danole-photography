@@ -4,7 +4,6 @@ import inHaldi from "@/assets/in-haldi.jpg";
 import inMehendi from "@/assets/in-mehendi.jpg";
 import inReception from "@/assets/in-reception.jpg";
 import inDrone from "@/assets/in-drone.jpg";
-import { TrustBar } from "@/components/TrustBar";
 import { STUDIO, waLink, CITIES, PACKAGES } from "@/lib/studio";
 
 export const Route = createFileRoute("/weddings")({
@@ -71,8 +70,6 @@ function Weddings() {
           </div>
         </div>
       </section>
-
-      <TrustBar compact />
 
       <section className="px-6 py-14 md:px-12 md:py-20">
         <div className="mx-auto max-w-[1600px]">

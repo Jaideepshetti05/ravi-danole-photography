@@ -2,7 +2,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import studio from "@/assets/studio.jpg";
 import inHaldi from "@/assets/in-haldi.jpg";
 import { STUDIO, WHY_US, CITIES } from "@/lib/studio";
-import { TrustBar } from "@/components/TrustBar";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -75,8 +74,6 @@ function About() {
           />
         </div>
       </section>
-
-      <TrustBar />
 
       <section className="px-6 py-14 md:px-12">
         <div className="mx-auto max-w-[1600px]">

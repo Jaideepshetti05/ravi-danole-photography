@@ -1,26 +1,12 @@
-# Studio Launchpad
+# Ravi Danole Photography
 
-give me best plan to build a website for photography or sudio enterprise
-
-This project was built with [Lovable](https://lovable.dev).
-
-**Live app**: https://photo-pro-place.lovable.app
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/c05b4c57-fe46-4a52-b542-bd72b37cd065).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Website for Ravi Danole Photography, a wedding and cinematic photography studio in Belagavi, Karnataka.
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Install Node.js and npm, then run:
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
+npm install
 npm run dev
 ```

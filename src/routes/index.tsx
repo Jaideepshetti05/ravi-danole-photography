@@ -43,7 +43,7 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
           name: "Ravi Danole Photography",
-          image: "https://photo-pro-place.lovable.app/favicon.ico",
+          image: inHero,
           telephone: STUDIO.phone,
           address: {
             "@type": "PostalAddress",
@@ -228,7 +228,7 @@ function Home() {
           width={1600}
           height={1000}
           loading="lazy"
-          className="h-[48vh] w-full object-cover md:h-[62vh]"
+          className="h-[48vh] w-full object-cover object-[center_40%] md:h-[62vh]"
         />
         <div className="veil absolute inset-0" />
         <div className="absolute inset-0 flex items-center px-6 md:px-12">

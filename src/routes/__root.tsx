@@ -7,10 +7,10 @@ import {
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
+import inHero from "../assets/in-hero.jpg";
 import { SiteHeader } from "../components/SiteHeader";
 import { SiteFooter } from "../components/SiteFooter";
 import { FloatingActions } from "../components/FloatingActions";
@@ -42,9 +42,6 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: { error: unknown; reset: () => void }) {
   console.error(error);
   const router = useRouter();
-  useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
-  }, [error]);
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -96,8 +93,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:description", content: "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. Packages from ₹20,000." },
       { name: "twitter:description", content: "Cinematic wedding, pre-wedding and event photography across Bangalore, Karnataka and India. Packages from ₹20,000." },
 
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f1f2e781-bcd7-4c93-a7ab-6b666b78e3fe/id-preview-59069c68--c05b4c57-fe46-4a52-b542-bd72b37cd065.lovable.app-1785416104113.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f1f2e781-bcd7-4c93-a7ab-6b666b78e3fe/id-preview-59069c68--c05b4c57-fe46-4a52-b542-bd72b37cd065.lovable.app-1785416104113.png" },
+      { property: "og:image", content: inHero },
+      { name: "twitter:image", content: inHero },
     ],
     links: [
       {
@@ -150,4 +147,3 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
-

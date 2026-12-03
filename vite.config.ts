@@ -7,10 +7,17 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
-  nitro: { preset: "node_server" },
+  nitro: false,
+  vite: {
+    build: { outDir: "dist" },
+  },
   tanstackStart: {
-    // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
-    // nitro/vite builds from this
-    server: { entry: "server" },
+    prerender: {
+      enabled: true,
+      autoStaticPathsDiscovery: true,
+      autoSubfolderIndex: true,
+      crawlLinks: true,
+      failOnError: true,
+    },
   },
 });

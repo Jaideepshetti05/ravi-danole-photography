@@ -11,7 +11,6 @@ import {
   STUDIO,
   waLink,
   PACKAGES,
-  REVIEWS,
   WHY_US,
   BOOKING_STEPS,
   CITIES,
@@ -245,34 +244,6 @@ function Home() {
         </div>
       </section>
 
-      {/* Reviews */}
-      <section className="px-6 py-14 md:px-12 md:py-20">
-        <div className="mx-auto max-w-[1600px]">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <p className="eyebrow">4.9 ★ on Google · 500+ couples</p>
-              <h2 className="mt-3 font-display text-3xl md:text-5xl">Client stories</h2>
-            </div>
-            <Link to="/reviews" className="btn-outline-gold !py-2.5">
-              All reviews
-            </Link>
-          </div>
-          <div className="mt-8 grid gap-3 md:grid-cols-3">
-            {REVIEWS.slice(0, 3).map((r) => (
-              <blockquote key={r.name} className="frame p-6">
-                <p className="text-primary">{"★".repeat(r.stars)}</p>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  “{r.text}”
-                </p>
-                <footer className="mt-5 border-t border-border pt-4 text-[0.62rem] uppercase tracking-[0.2em]">
-                  <span className="text-foreground">{r.name}</span>
-                  <span className="text-muted-foreground"> · {r.event} · {r.city}</span>
-                </footer>
-              </blockquote>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Booking process */}
       <section className="border-y border-border bg-ink/60 px-6 py-14 md:px-12 md:py-20">
